@@ -1,0 +1,4 @@
+*.rhai text eol=lf
+*.json text eol=lf
+*.sig binary
+*.dll binary

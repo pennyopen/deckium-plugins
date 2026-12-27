@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "dolphin",
+  "name": "Dolphin",
+  "version": "1.0.0",
+  "apps": ["org.kde.dolphin", "dolphin"],
+  "description": "Open your favourite folders",
+  "permission": "folders"
+}

@@ -1,0 +1,12 @@
+{
+  "api": 1,
+  "id": "cities",
+  "name": "Cities: Skylines II",
+  "short_name": "Cities II",
+  "version": "1.1.0",
+  "apps": ["cities2.exe", "cities2", "steam_app_949230", "steam-949230", "cities skylines ii", "cities: skylines ii"],
+  "description": "City stats and speed controls",
+  "permission": "telemetry",
+  "companion": "cities-v1",
+  "session_file": "city.json"
+}
