@@ -1,0 +1,9 @@
+{
+  "api": 2,
+  "id": "konsole",
+  "name": "Konsole",
+  "version": "2.0.0",
+  "apps": ["org.kde.konsole", "konsole"],
+  "description": "Tabs, split panes and chmod",
+  "permission": "konsole"
+}

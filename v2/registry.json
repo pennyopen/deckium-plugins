@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "packages": [
+    {
+      "manifest": {
+        "api": 1,
+        "id": "cities",
+        "name": "Cities: Skylines II",
+        "short_name": "Cities II",
+        "version": "1.1.0",
+        "apps": [
+          "cities2.exe",
+          "cities2",
+          "steam_app_949230",
+          "steam-949230",
+          "cities skylines ii",
+          "cities: skylines ii"
+        ],
+        "description": "City stats and speed controls",
+        "permission": "telemetry",
+        "companion": "cities-v1",
+        "session_file": "city.json"
+      },
+      "sha256": "7487b460560f6213b944d148a7de3b871be7cacf371f4fb79cba0ded319d130d"
+    },
+    {
+      "manifest": {
+        "api": 1,
+        "id": "dolphin",
+        "name": "Dolphin",
+        "version": "1.0.0",
+        "apps": [
+          "org.kde.dolphin",
+          "dolphin"
+        ],
+        "description": "Open your favourite folders",
+        "permission": "folders"
+      },
+      "sha256": "db4a778ed41178247cb91cb42ef32f298dab1d912e31e4655be9bcf7f5473840"
+    },
+    {
+      "manifest": {
+        "api": 2,
+        "id": "konsole",
+        "name": "Konsole",
+        "version": "2.0.0",
+        "apps": [
+          "org.kde.konsole",
+          "konsole"
+        ],
+        "description": "Tabs, split panes and chmod",
+        "permission": "konsole"
+      },
+      "sha256": "f6271486948585d3a3860c9443a2d449759a807d0a5ceac740c0484702da1ab4"
+    }
+  ]
+}

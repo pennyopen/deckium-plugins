@@ -10,12 +10,16 @@ account is required. Existing installations work offline.
 | --- | --- | --- |
 | [Cities: Skylines II](cities/) | City statistics and simulation controls | Game telemetry and commands, separately approved companion mod |
 | [Dolphin](dolphin/) | Quick access to common folders | Open folders |
-| [Konsole](konsole/) | Interactive chmod calculator | Display only |
+| [Konsole](v2/konsole/) | Tabs, split panes and chmod calculator | Tabs and splits |
 
 ## How distribution works
 
-Deckium verifies [registry.json](registry.json) against the detached Ed25519
-signature in [registry.sig](registry.sig) using a public key pinned in the
+Current controllers use the [API 2 catalog](v2/registry.json), which includes
+compatible API 1 plugins. Older controllers use the [original catalog](registry.json)
+and the [display-only Konsole calculator](konsole/).
+
+Deckium verifies each catalog against its adjacent Ed25519
+signature using a public key pinned in the
 controller. App matching runs locally. The controller fetches a selected
 plugin's main.rhai on installation or update and checks its SHA-256 digest
 against the signed index. The Cities companion DLL has a separate checksum
