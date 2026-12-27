@@ -32,3 +32,14 @@ Each plugin directory contains its manifest and script. The manifest in the
 signed index determines the access shown on the device. Maintainers regenerate
 and sign the index after reviewing package changes. Preserve LF line endings
 and bump the semantic version for each new release.
+
+## License
+
+Deckium’s first-party plugins, their documentation and the Deckium Cities
+companion are available under the [MIT License](LICENSE). Keep the copyright
+and license notice with redistributed copies. The [companion source](https://github.com/pennyopen/deckium/tree/master/plugins/cities)
+lives in the controller repository.
+
+Independent plugin authors can choose their own licenses. Third-party code
+and artwork retain their original terms. The license grants no trademark
+rights to the Deckium name or logos.
