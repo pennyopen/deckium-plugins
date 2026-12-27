@@ -11,12 +11,15 @@ account is required. Existing installations work offline.
 | [Cities: Skylines II](cities/) | City statistics and simulation controls | Game telemetry and commands, separately approved companion mod |
 | [Dolphin](dolphin/) | Quick access to common folders | Open folders |
 | [Konsole](v2/konsole/) | Tabs, split panes and chmod calculator | Tabs and splits |
+| [T3 Code](v3/t3code/) | Threads, projects, models, effort and usage limits | T3 keys and local project menu |
 
 ## How distribution works
 
-Current controllers use the [API 2 catalog](v2/registry.json), which includes
-compatible API 1 plugins. Older controllers use the [original catalog](registry.json)
-and the [display-only Konsole calculator](konsole/).
+Current controllers use the [API 3 catalog](v3/registry.json), which includes
+compatible API 1 and API 2 plugins. API 2 controllers use the
+[API 2 catalog](v2/registry.json), and older controllers use the
+[original catalog](registry.json) and the
+[display-only Konsole calculator](konsole/).
 
 Deckium verifies each catalog against its adjacent Ed25519
 signature using a public key pinned in the

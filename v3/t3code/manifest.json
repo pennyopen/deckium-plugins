@@ -1,0 +1,9 @@
+{
+  "api": 3,
+  "id": "t3code",
+  "name": "T3 Code",
+  "version": "1.0.1",
+  "apps": ["com.t3tools.T3Code", "t3code", "T3 Code", "T3 Code (Beta)", "t3-code"],
+  "description": "Threads, projects and models",
+  "permission": "t3code"
+}
