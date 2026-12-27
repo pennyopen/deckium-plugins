@@ -1,0 +1,9 @@
+{
+  "api": 1,
+  "id": "konsole",
+  "name": "Konsole",
+  "version": "1.0.0",
+  "apps": ["org.kde.konsole", "konsole"],
+  "description": "Interactive chmod calculator",
+  "permission": "display"
+}

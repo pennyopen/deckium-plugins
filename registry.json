@@ -37,6 +37,21 @@
         "permission": "folders"
       },
       "sha256": "db4a778ed41178247cb91cb42ef32f298dab1d912e31e4655be9bcf7f5473840"
+    },
+    {
+      "manifest": {
+        "api": 1,
+        "id": "konsole",
+        "name": "Konsole",
+        "version": "1.0.0",
+        "apps": [
+          "org.kde.konsole",
+          "konsole"
+        ],
+        "description": "Interactive chmod calculator",
+        "permission": "display"
+      },
+      "sha256": "63011714398499cd68559be6fca06dd0d3335af7a988eac018959acf79ca68fa"
     }
   ]
 }

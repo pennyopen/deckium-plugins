@@ -10,6 +10,7 @@ account is required. Existing installations work offline.
 | --- | --- | --- |
 | [Cities: Skylines II](cities/) | City statistics and simulation controls | Game telemetry and commands, separately approved companion mod |
 | [Dolphin](dolphin/) | Quick access to common folders | Open folders |
+| [Konsole](konsole/) | Interactive chmod calculator | Display only |
 
 ## How distribution works
 
